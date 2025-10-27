@@ -1,0 +1,513 @@
+/* =================== RESET + CƠ BẢN =================== */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* =================== HEADER =================== */
+header {
+  background: linear-gradient(135deg, #a26b23, #6b4909);
+  color: white;
+  padding: 1.2rem;
+  text-align: center;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* =================== BANNER =================== */
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 3px solid #a26b23;
+}
+
+/* =================== NAVBAR =================== */
+nav {
+  background-color: #6b4909;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.7rem;
+  gap: 1rem;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #a26b23;
+  color: #fff5e1;
+}
+
+
+/* =================== MAIN =================== */
+main {
+  padding: 2rem;
+  text-align: center;
+}
+
+/* =================== SẢN PHẨM =================== */
+/* === ẢNH SẢN PHẨM ĐỒNG BỘ KÍCH THƯỚC === */
+.product-card img,
+.product-detail img,
+.related-products img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Hover nhẹ cho ảnh */
+.product-card img:hover,
+.related-products img:hover {
+  transform: scale(1.02);
+  transition: 0.3s ease;
+}
+
+/* =================== DANH SÁCH SẢN PHẨM =================== */
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 1rem 0;
+}
+
+.product {
+  width: 220px;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product:hover img {
+  transform: scale(1.05);
+}
+
+.product p {
+  font-weight: 600;
+  margin: 0.5rem 0 0.3rem;
+  color: #4a3a1f;
+}
+
+.product span {
+  color: #d10024;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* =================== CHI TIẾT SẢN PHẨM =================== */
+.product-detail {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: start;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.product-detail img {
+  width: 350px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.product-detail img:hover {
+  transform: scale(1.05);
+}
+
+.product-info {
+  max-width: 400px;
+  text-align: left;
+}
+
+.product-info h2 {
+  color: #834b0b;
+  font-weight: bold;
+}
+
+.price {
+  color: #d10024;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.btn-buy {
+  background-color: #834b0b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn-buy:hover {
+  background-color: #a55f0d;
+}
+
+/* =================== CHI TIẾT SẢN PHẨM =================== */
+.product-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.product-detail img {
+  width: 380px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-info h2 {
+  margin-bottom: 10px;
+  color: #834b0b;
+}
+
+.product-info .price {
+  color: #c25b0b;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.btn-buy {
+  background-color: #834b0b;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-buy:hover {
+  background-color: #a05e1a;
+}
+
+/* =================== SẢN PHẨM GỢI Ý =================== */
+.related-products {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.related-products h3 {
+  color: #834b0b;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.related-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.suggest-item {
+  width: 220px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.suggest-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.suggest-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.suggest-name {
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.suggest-price {
+  color: #c25b0b;
+  font-weight: bold;
+}
+
+
+/* =================== ICON ACCOUNT & CART =================== */
+.icon-btn {
+  color: white;
+  margin-left: 20px;
+  font-size: 1.4rem;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.15);
+  color: #ffcf70;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  font-size: 12px;
+  padding: 2px 6px;
+  font-weight: 600;
+}
+
+/* =================== FOOTER =================== */
+footer {
+  background-color: #6b4909;
+  color: #f1f1f1;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.95rem;
+  margin-top: 2rem;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+}
+
+footer a {
+  color: #ffd08a;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* =================== BLOG SECTION =================== */
+.blog-section {
+  background-color: #fff;
+  padding: 3rem 2rem;
+  margin-top: 3rem;
+}
+
+.blog-section h2 {
+  text-align: center;
+  color: #834b0b;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.blog-item {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.blog-item img {
+  width: 45%;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  object-fit: cover;
+  height: 280px;
+}
+
+.blog-text {
+  width: 50%;
+  color: #4a3a1f;
+}
+
+.blog-text h3 {
+  color: #834b0b;
+  margin-bottom: 0.8rem;
+}
+
+.blog-item.right {
+  flex-direction: row-reverse;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blog-item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+  .blog-item img, .blog-text {
+    width: 100%;
+  }
+}
+/* =================== HÀNG SẢN PHẨM THEO NHÓM =================== */
+.product-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+/* =================== ZIC ZAC SECTION =================== */
+.ziczac-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  margin: 60px auto;
+  max-width: 1100px;
+  flex-wrap: wrap;
+  transition: all 0.3s ease;
+}
+
+.ziczac-row:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+/* ---------- CỘT SẢN PHẨM ---------- */
+.product-column {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 40%;
+}
+
+.product-column .product {
+  background: #fff8ef;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-column .product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.product-column img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.product-column p {
+  color: #222;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.product-column span {
+  color: #834b0b;
+  font-weight: bold;
+}
+
+.btn-buy {
+  background-color: #834b0b;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-buy:hover {
+  background-color: #a35c0f;
+}
+
+/* ---------- BLOG TRONG ZIC ZAC ---------- */
+.ziczac-row .blog-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff8ef;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  width: 40%;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ziczac-row .blog-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.ziczac-row .blog-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-bottom: 15px;
+}
+
+.ziczac-row .blog-text {
+  width: 90%;
+}
+
+.ziczac-row .blog-text h3 {
+  color: #834b0b;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.ziczac-row .blog-text p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .ziczac-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  .product-column, .ziczac-row .blog-item {
+    width: 90%;
+  }
+}
